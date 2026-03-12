@@ -1,0 +1,16 @@
+kafka:
+  bootstrap_servers: "localhost:9092"
+  group_id: "table-consumer-group"
+  main_topic: "html_table_rows"
+  retry_topic: "html_table_retry"
+  dlq_topic: "html_table_dlq"
+
+postgres:
+  host: "localhost"
+  port: 5432
+  user: "kafkauser"
+  password: "kafkapass"
+  dbname: "kafkadb"
+
+processing:
+  max_retry: 3
