@@ -2,8 +2,8 @@ package processor
 
 import (
 	"database/sql"
-	"html-table-ingestion/internal/db"
-	"html-table-ingestion/internal/models"
+	"dynamic-ingestor/internal/db"
+	"dynamic-ingestor/internal/models"
 )
 
 type TableProcessor struct {

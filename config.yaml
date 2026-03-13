@@ -1,13 +1,27 @@
 kafka:
-  bootstrap_servers: "localhost:9092"
-  group_id: "table-consumer-group"
+  bootstrap_servers:
+    - "localhost:9092"
+  group_id: "table-consumer-group-new_2"
   main_topic: "html_table_rows"
   retry_topic: "html_table_retry"
   dlq_topic: "html_table_dlq"
 
+  producer:
+    required_acks: "all"
+    max_retries: 5
+    idempotent: true
+    compression: "snappy"
+    return_successes: true
+
+  consumer:
+    auto_offset_reset: "earliest"
+    enable_auto_commit: false
+    session_timeout_ms: 10000
+    max_processing_time_ms: 300000
+
 postgres:
   host: "localhost"
-  port: 5432
+  port: 5433
   user: "kafkauser"
   password: "kafkapass"
   dbname: "kafkadb"

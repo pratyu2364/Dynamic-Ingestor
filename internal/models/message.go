@@ -1,6 +1,5 @@
 package models
 
-package models
 
 type Message struct {
 	TableName string                 `json:"table_name"`

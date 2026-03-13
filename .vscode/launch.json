@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Consumer",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}/cmd/consumer",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug Producer",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}/cmd/producer",
+      "args": ["https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population", "country_table_new"],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
