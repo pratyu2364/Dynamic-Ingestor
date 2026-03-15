@@ -1,0 +1,25 @@
+# Binaries
+bin/
+*.exe
+*.out
+
+# Config with real credentials
+config.yaml
+
+# Environment files
+.env
+*.env
+!sample.env
+
+# Go build cache
+*.test
+*.prof
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
