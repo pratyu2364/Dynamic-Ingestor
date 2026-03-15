@@ -31,7 +31,6 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
-
 	consumerGroup, err := ikafka.NewConsumerGroup(
 		cfg.Kafka.BootstrapServers,
 		cfg.Kafka.GroupID,

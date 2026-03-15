@@ -14,7 +14,7 @@ kafka:
     return_successes: true
 
   consumer:
-    auto_offset_reset: "earliest"
+    auto_offset_reset: "latest"
     enable_auto_commit: false
     session_timeout_ms: 10000
     max_processing_time_ms: 300000
